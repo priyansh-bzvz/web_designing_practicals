@@ -1,0 +1,33 @@
+h2 {
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    font-weight: normal;
+}
+h2 span {
+    color: red;
+}
+#menu1 {
+    float: left;
+}
+#menu1 a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 10px;
+    margin-right: 5px;
+    text-decoration: none;
+    
+}
+#menu2 {
+    clear: both;
+}
+#menu2 a {
+    margin-top: 10px;
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 10px;
+    margin-right: 5px;
+    text-decoration: none;
+}
