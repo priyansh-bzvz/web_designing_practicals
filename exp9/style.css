@@ -42,3 +42,18 @@ h2 {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* my name styling */
+footer{
+    display: inline-block;
+    color: #4f316c;
+    font-style: italic;
+    background-color: #dfc9f2;
+    border-radius: 20px;
+    border: dotted #c084fc ;
+    padding: 10px;
+}
+footer p{
+    margin: 0;
+}
