@@ -1,0 +1,518 @@
+/* page-styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header-styling */
+header {
+    background-color: #25151D;
+    padding: 15px 40px;
+}
+
+
+/* Header top layout */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* Logo styling */
+.logo h1 {
+    color: #C1123F;
+    margin: 0;
+    font-size: 28px;
+}
+
+.logo p {
+    color: #B99AA5;
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+
+/* Search bar styling */
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #B99AA5;
+    border-radius: 5px 0 0 5px;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-size: 14px;
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #C1123F;
+}
+
+
+/* User links styling */
+.user-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-links a {
+    color: #F9E9ED;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.user-links a:hover {
+    color: #C1123F;
+}
+
+
+/* Navigation bar styling */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #49313B;
+}
+
+.navbar a {
+    color: #F9E9ED;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #C1123F;
+}
+
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 40px;
+}
+
+.hero-content {
+    width: 45%;
+}
+
+.hero-content h2 {
+    color: #F9E9ED;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #B99AA5;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-content a {
+    display: inline-block;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.hero-content a:hover {
+    background-color: #C1123F;
+}
+
+.hero-image {
+    width: 50%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* Categories Section */
+.categories {
+    padding: 40px;
+    text-align: center;
+}
+
+.categories h2 {
+    color: #F9E9ED;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.categories p {
+    color: #B99AA5;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.category-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.category-card {
+    width: 30%;
+    background-color: #25151D;
+    padding: 15px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.category-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.category-card h3 {
+    color: #F9E9ED;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+.category-card:hover {
+    background-color: #38202B;
+}
+
+/* feature products */
+.featured-products {
+    padding: 40px;
+    text-align: center;
+}
+.featured-products h2 {
+    color: #F9E9ED;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.featured-products  p {
+    color: #B99AA5;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Product Container */
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Product Card */
+.product-card {
+    width: 23%;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: #25151D;
+    border-radius: 8px;
+}
+/* Product Image */
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+/* Product Name */
+.product-card h3 {
+    color: #F9E9ED;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+/* Product Category */
+.product-card p {
+    color: #B99AA5;
+    
+    font-size: 14px;
+}
+/* View Product Link */
+.product-card a {
+    display: inline-block;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.product-card a:hover {
+    background-color: #C1123F;
+}
+/* Product Card Hover */
+.product-card:hover {
+    background-color: #38202B;
+}
+
+/* Special Offers Section */
+.special-offers {
+    margin: 40px;
+    padding: 50px 40px;
+    background-color: #25151D;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.offer-content h2 {
+    color: #F9E9ED;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.offer-content p {
+    color: #B99AA5;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.offer-content a {
+    display: inline-block;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.offer-content a:hover {
+    background-color: #C1123F;
+}
+
+/* Why GAMEGRID Section */
+.why_gamegrid {
+    padding: 40px;
+    text-align: center;
+}
+
+.why_gamegrid h2 {
+    color: #F9E9ED;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.why_gamegrid > p {
+    color: #B99AA5;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Features Container */
+.features_container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Individual Feature Card */
+.feature_card {
+    width: 30%;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #25151D;
+    border-radius: 8px;
+}
+
+.feature_card h3 {
+    color: #C1123F;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.feature_card p {
+    color: #B99AA5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.feature_card:hover {
+    background-color: #38202B;
+}
+
+/* Footer Section */
+.footer {
+    background-color: #25151D;
+    padding: 40px;
+    margin-top: 40px;
+}
+
+.footer_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer_about h2 {
+    color: #C1123F;
+    font-size: 25px;
+}
+
+.footer_about p,
+.footer_contact p {
+    color: #B99AA5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer_contact h3 {
+    color: #F9E9ED;
+    font-size: 18px;
+}
+
+.footer_bottom {
+    text-align: center;
+    border-top: 1px solid #49313B;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.footer_bottom p {
+    color: #B99AA5;
+    font-size: 13px;
+}
+
+/* Tablet Responsive Design */
+@media screen and (max-width: 992px) {
+    /* Header */
+    .header-top {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .search-bar input {
+        width: 200px;
+    }
+    /* Hero Section */
+    .hero {
+        gap: 25px;
+        padding: 40px 25px;
+    }
+    .hero-content h2 {
+        font-size: 30px;
+    }
+    /* Category Cards */
+    .category-card {
+        width: 45%;
+    }
+    /* Featured Products */
+    .product-card {
+        width: 45%;
+    }
+    /* Feature Cards */
+    .feature_card {
+        width: 30%;
+    }
+}
+
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+    /* Header */
+    header {
+        padding: 15px 20px;
+    }
+    .header-top {
+        flex-direction: column;
+        align-items: center;
+    }
+    .search-bar input {
+        width: 180px;
+    }
+    .user-links {
+        gap: 15px;
+    }
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    /* Hero Section */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+    .hero-content h2 {
+        font-size: 27px;
+    }
+    /* Category Cards */
+    .category-card {
+        width: 100%;
+    }
+    /* Featured Products */
+    .product-card {
+        width: 100%;
+    }
+    /* Special Offers */
+    .special-offers {
+        margin: 20px;
+        padding: 35px 20px;
+    }
+    /* Why GAMEGRID */
+    .features_container {
+        flex-direction: column;
+    }
+    .feature_card {
+        width: 100%;
+    }
+    /* Footer */
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+
+/* Small Mobile Screens */
+@media screen and (max-width: 400px) {
+    .search-bar input {
+        width: 140px;
+    }
+    .navbar {
+        gap: 12px;
+    }
+    .navbar a {
+        font-size: 12px;
+    }
+    .hero-content h2 {
+        font-size: 23px;
+    }
+    .categories,
+    .featured-products,
+    .why_gamegrid {
+        padding: 25px 15px;
+    }
+}
