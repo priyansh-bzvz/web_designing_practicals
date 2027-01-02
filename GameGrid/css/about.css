@@ -1,0 +1,497 @@
+/* Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header Styling */
+header {
+    background-color: #25151D;
+    padding: 15px 40px;
+}
+
+/* Header Top Layout */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo Styling */
+.logo h1 {
+    color: #C1123F;
+    margin: 0;
+    font-size: 28px;
+}
+
+.logo p {
+    color: #B99AA5;
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #B99AA5;
+    border-radius: 5px 0 0 5px;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-size: 14px;
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #C1123F;
+}
+
+/* User Links */
+.user-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-links a {
+    color: #F9E9ED;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.user-links a:hover {
+    color: #C1123F;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #49313B;
+}
+
+.navbar a {
+    color: #F9E9ED;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #C1123F;
+}
+
+/* About Hero Section */
+.about-hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #1F1118;
+}
+
+.about-hero h2 {
+    color: #F9E9ED;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero-tagline {
+    color: #C1123F;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #B99AA5;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Who We Are Section */
+.who-we-are {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px 60px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #C1123F;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #B99AA5;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Our Mission Section */
+.our-mission {
+    text-align: center;
+    padding: 50px 60px;
+    background-color: #25151D;
+}
+
+.our-mission h2 {
+    color: #C1123F;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.our-mission p {
+    color: #B99AA5;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* What We Offer Section */
+.what-we-offer {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.what-we-offer h2 {
+    color: #C1123F;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.offer-description {
+    color: #B99AA5;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Offer Cards Container */
+.offer-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual Offer Card */
+.offer-card {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 25px 20px;
+    background-color: #25151D;
+    border-radius: 10px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.offer-card:hover {
+    background-color: #38202B;
+    transform: translateY(-4px);
+}
+
+.offer-card h3 {
+    color: #F9E9ED;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.offer-card p {
+    color: #B99AA5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Why Choose GAMEGRID Section */
+.why-gamegrid {
+    padding: 50px 40px;
+    text-align: center;
+    background-color: #1F1118;
+}
+
+.why-gamegrid h2 {
+    color: #C1123F;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.why-description {
+    color: #B99AA5;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Why Cards Container */
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Individual Why Card */
+.why-card {
+    flex: 1 1 250px;
+    max-width: 320px;
+    padding: 25px 20px;
+    background-color: #25151D;
+    border-radius: 10px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.why-card:hover {
+    background-color: #38202B;
+    transform: translateY(-4px);
+}
+
+.why-card h3 {
+    color: #F9E9ED;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #B99AA5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #25151D;
+    padding: 4px 40px 4px;
+    margin-top: 40px;
+}
+
+.footer_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer_about h2 {
+    color: #C1123F;
+    font-size: 25px;
+}
+
+.footer_about p,
+.footer_contact p {
+    color: #B99AA5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer_contact a {
+    text-decoration: none;
+    color: #B99AA5;
+    transition: color 0.3s ease;
+}
+
+.footer_contact a:hover {
+    color: #C1123F;
+}
+
+.footer_contact h3 {
+    color: #F9E9ED;
+    font-size: 18px;
+}
+
+.footer_bottom {
+    text-align: center;
+    border-top: 1px solid #49313B;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.footer_bottom p {
+    color: #B99AA5;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+/* Tablet View */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    /* Header */
+    header {
+        padding: 15px 25px;
+    }
+    .header-top {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .search-bar input {
+        width: 200px;
+    }
+    .user-links {
+        gap: 15px;
+    }
+    /* Navigation */
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px 30px;
+    }
+    /* Who We Are */
+    .who-we-are {
+        padding: 40px 30px;
+        gap: 25px;
+    }
+    .about-image img {
+        height: 250px;
+    }
+    /* Other Sections */
+    .what-we-offer,
+    .why-gamegrid {
+        padding: 40px 25px;
+    }
+    .offer-card {
+        flex: 1 1 220px;
+    }
+    .why-card {
+        flex: 1 1 250px;
+    }
+    /* Footer */
+    .footer {
+        padding: 20px 25px;
+    }
+
+}
+
+/* mobile view */
+@media screen and (max-width: 600px) {
+    /* Header */
+    header {
+        padding: 15px;
+    }
+
+    .header-top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .search-bar input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .search-bar button {
+        padding: 10px 14px;
+    }
+
+    .user-links {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /* Navigation */
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .about-hero {
+        padding: 40px 20px;
+    }
+    .about-hero h2 {
+        font-size: 27px;
+    }
+    .who-we-are {
+        flex-direction: column;
+        padding: 35px 20px;
+    }
+    .about-image {
+        width: 100%;
+    }
+    .about-image img {
+        height: 220px;
+    }
+    .our-mission {
+        padding: 35px 20px;
+    }
+    .what-we-offer,
+    .why-gamegrid {
+        padding: 35px 20px;
+    }
+    .offer-card,
+    .why-card {
+        max-width: 100%;
+        width: 100%;
+    }
+    .footer {
+        padding: 20px;
+    }
+    .footer_bottom {
+        margin-top: 20px;
+    }
+    .footer_container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+}
