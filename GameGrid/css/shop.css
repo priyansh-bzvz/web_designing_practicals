@@ -323,30 +323,119 @@ header {
 }
 
 /* Tablet Responsive Design */
-@media screen and (max-width: 992px) {
+@media screen and (min-width: 601px) and (max-width: 992px) {
+    /* Header */
+    header {
+        padding: 15px 25px;
+    }
+
     .header-top {
         flex-wrap: wrap;
+        justify-content: center;
         gap: 20px;
     }
+
     .search-bar input {
         width: 200px;
+    }
+
+    .user-links {
+        gap: 15px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px 30px;
+    }
+
+    /* Shop Hero */
+    .shop-hero {
+        padding: 40px 20px;
+    }
+
+    .shop-hero h2 {
+        font-size: 29px;
+    }
+
+    /* Category Navigation */
+    .shop-categories {
+        padding: 25px 20px;
+    }
+
+    .shop-category-links {
+        gap: 12px;
+    }
+
+    /* Product Sections */
+    .shop-products {
+        padding: 30px 25px;
+    }
+
+    .shop-product-container {
+        gap: 20px;
+    }
+
+    .shop-product-card {
+        flex: 1 1 220px;
+        max-width: 300px;
+    }
+
+    .product-image {
+        height: 170px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 20px 25px;
     }
 }
 
 /* Mobile Responsive Design */
 @media screen and (max-width: 600px) {
+    /* Mobile Header */
     header {
-        padding: 15px 20px;
+        padding: 15px;
     }
+
     .header-top {
         flex-direction: column;
         align-items: center;
-    }
-    .search-bar input {
-        width: 180px;
-    }
-    .user-links {
         gap: 15px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .logo p {
+        text-align: center;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .search-bar input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .search-bar button {
+        padding: 10px 14px;
+    }
+
+    .user-links {
+        justify-content: center;
+        gap: 25px;
     }
     .navbar {
         flex-wrap: wrap;
@@ -366,18 +455,5 @@ header {
     .footer_container {
         flex-direction: column;
         gap: 20px;
-    }
-}
-
-/* Small Mobile Screens */
-@media screen and (max-width: 400px) {
-    .search-bar input {
-        width: 140px;
-    }
-    .navbar {
-        gap: 12px;
-    }
-    .navbar a {
-        font-size: 12px;
     }
 }

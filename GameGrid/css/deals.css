@@ -1,4 +1,3 @@
-
 /* Page Styling */
 body {
     margin: 0;
@@ -315,34 +314,93 @@ header {
 
 /* Mobile Responsive Design */
 @media screen and (max-width: 600px) {
+
+    /* Header */
     header {
-        padding: 15px 20px;
+        padding: 15px;
     }
 
     .header-top {
         flex-direction: column;
         align-items: center;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .logo p {
+        text-align: center;
+    }
+
+    /* Search Bar */
+    .search-bar {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
     }
 
     .search-bar input {
-        width: 180px;
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        box-sizing: border-box;
     }
 
+    .search-bar button {
+        padding: 10px 14px;
+    }
+
+    /* User Links */
     .user-links {
-        gap: 15px;
+        justify-content: center;
+        gap: 25px;
     }
 
+    /* Navigation */
     .navbar {
         flex-wrap: wrap;
         gap: 15px;
+    }
+
+    /* Deals Hero */
+    .deals-hero {
+        padding: 40px 20px;
     }
 
     .deals-hero h2 {
         font-size: 26px;
     }
 
+    .deals-hero p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* Deals Sections */
     .deals-section {
         padding: 30px 15px;
+    }
+
+    .deals-section h2 {
+        font-size: 23px;
+    }
+
+    .deals-section > p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* Product Cards */
+    .deals-container {
+        gap: 20px;
+        margin-top: 25px;
     }
 
     .deals-product-card {
@@ -351,23 +409,14 @@ header {
         max-width: 320px;
     }
 
+    /* Footer */
+    .footer {
+        padding: 20px;
+    }
+
     .footer_container {
         flex-direction: column;
         gap: 20px;
     }
-}
 
-/* Small Mobile Screens */
-@media screen and (max-width: 400px) {
-    .search-bar input {
-        width: 140px;
-    }
-
-    .navbar {
-        gap: 12px;
-    }
-
-    .navbar a {
-        font-size: 12px;
-    }
 }
