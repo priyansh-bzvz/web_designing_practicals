@@ -235,6 +235,8 @@ header {
 
 .shop-product-card a {
     text-decoration: none;
+    display: block;
+    width: 100%;
 }
 
 .shop-product-card h3 {
