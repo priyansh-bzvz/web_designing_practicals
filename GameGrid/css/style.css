@@ -411,6 +411,15 @@ header {
     font-size: 18px;
 }
 
+.footer_contact  a{
+    text-decoration: none;
+    color: #B99AA5;
+    transition: color 0.3s ease;
+}
+.footer_contact a:hover{
+    color: #C1123F;
+}
+
 .footer_bottom {
     text-align: center;
     border-top: 1px solid #49313B;
