@@ -1,0 +1,407 @@
+/* page-styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header-styling */
+header {
+    background-color: #25151D;
+    padding: 15px 40px;
+}
+
+
+/* Header top layout */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* Logo styling */
+.logo h1 {
+    color: #C1123F;
+    margin: 0;
+    font-size: 28px;
+}
+
+.logo p {
+    color: #B99AA5;
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+
+/* Search bar styling */
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #B99AA5;
+    border-radius: 5px 0 0 5px;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-size: 14px;
+    box-sizing: border-box;
+    height: 40px;
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    height: 40px;
+}
+
+.search-bar input:focus {
+    outline: none;
+    border-color: #C1123F;
+}
+
+.search-bar button:hover {
+    background-color: #C1123F;
+}
+
+
+/* User links styling */
+.user-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-links a {
+    color: #F9E9ED;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.user-links a:hover {
+    color: #C1123F;
+}
+
+
+/* Navigation bar styling */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #49313B;
+}
+
+.navbar a {
+    color: #F9E9ED;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #C1123F;
+}
+
+
+/* Account Hero Section */
+.account_hero {
+    background-color: #1F1118;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.account_hero h1 {
+    color: #F9E9ED;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.account_hero p {
+    color: #B99AA5;
+    font-size: 16px;
+}
+
+/* Account Section */
+.account_section {
+    background-color: #160D12;
+    padding: 60px 8%;
+}
+
+.account_container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.account_card {
+    background-color: #25151D;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.account_card h2 {
+    color: #F9E9ED;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.account_card>p {
+    color: #B99AA5;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.account_form .form_group {
+    margin-bottom: 20px;
+}
+
+.account_form label {
+    display: block;
+    color: #F9E9ED;
+    margin-bottom: 8px;
+}
+
+.account_form input {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #51313E;
+    border-radius: 6px;
+    background-color: #160D12;
+    color: #F9E9ED;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.account_form input:focus {
+    outline: none;
+    border-color: #C1123F;
+}
+
+.forgot_password {
+    display: block;
+    text-align: right;
+    color: #C1123F;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.forgot_password:hover {
+    color: #F9E9ED;
+}
+
+.account_form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #8F1238;
+    color: #F9E9ED;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.account_form button:hover {
+    background-color: #C1123F;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #25151D;
+    padding: 4px 40px 4px;
+    margin-top: 40px;
+}
+
+.footer_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer_about h2 {
+    color: #C1123F;
+    font-size: 25px;
+}
+
+.footer_about p,
+.footer_contact p {
+    color: #B99AA5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer_contact a {
+    text-decoration: none;
+    color: #B99AA5;
+    transition: color 0.3s ease;
+}
+
+.footer_contact a:hover {
+    color: #C1123F;
+}
+
+.footer_contact h3 {
+    color: #F9E9ED;
+    font-size: 18px;
+}
+
+.footer_bottom {
+    text-align: center;
+    border-top: 1px solid #49313B;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.footer_bottom p {
+    color: #B99AA5;
+    font-size: 13px;
+}
+
+/* Tablet Responsive */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    /* Header */
+    header {
+        padding: 15px 25px;
+    }
+
+    .header-top {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .search-bar input {
+        width: 200px;
+    }
+
+    .user-links {
+        gap: 15px;
+    }
+
+    /* Navigation */
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px 30px;
+    }
+
+    /* Account Section */
+    .account_section {
+        padding: 50px 4%;
+    }
+
+    .account_container {
+        gap: 20px;
+    }
+
+    .account_card {
+        padding: 25px 20px;
+    }
+}
+
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+
+    /* Header */
+    header {
+        padding: 15px;
+    }
+
+    .header-top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .search-bar input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .search-bar button {
+        padding: 10px 14px;
+    }
+
+    .user-links {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /* Navigation */
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* Account Hero */
+    .account_hero {
+        padding: 45px 15px;
+    }
+
+    .account_hero h1 {
+        font-size: 28px;
+    }
+
+    .account_hero p {
+        font-size: 14px;
+    }
+
+    /* Account Section */
+    .account_section {
+        padding: 40px 15px;
+    }
+
+    .account_container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .account_card {
+        width: 100%;
+        max-width: 450px;
+        box-sizing: border-box;
+        flex: none;
+        padding: 25px 20px;
+    }
+}
