@@ -64,6 +64,7 @@ header {
     color: #F9E9ED;
     font-size: 14px;
     cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
 .search-bar button:hover {
@@ -82,6 +83,7 @@ header {
     color: #F9E9ED;
     text-decoration: none;
     font-size: 14px;
+    transition: color 0.3s ease;
 }
 
 .user-links a:hover {
@@ -103,6 +105,7 @@ header {
     color: #F9E9ED;
     text-decoration: none;
     font-size: 14px;
+    transition: color 0.3s ease;
 }
 
 .navbar a:hover {
@@ -144,6 +147,7 @@ header {
     padding: 12px 24px;
     border-radius: 5px;
     font-size: 14px;
+    transition: background-color 0.3s ease;
 }
 
 .hero-content a:hover {
@@ -193,6 +197,11 @@ header {
     padding: 15px;
     border-radius: 8px;
     box-sizing: border-box;
+    transition: background-color 0.3s ease;
+}
+
+.category-card:hover {
+    background-color: #38202B;
 }
 
 .category-card img {
@@ -215,9 +224,6 @@ header {
     color: #F9E9ED;
     font-size: 17px;
     margin-bottom: 5px;
-}
-.category-card:hover {
-    background-color: #38202B;
 }
 
 /* feature products */
@@ -251,6 +257,11 @@ header {
     box-sizing: border-box;
     background-color: #25151D;
     border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+/* Product Card Hover */
+.product-card:hover {
+    background-color: #38202B;
 }
 /* Product Image */
 .product-card img {
@@ -280,13 +291,10 @@ header {
     padding: 10px 18px;
     border-radius: 5px;
     font-size: 14px;
+    transition: background-color 0.3s ease;
 }
 .product-card a:hover {
     background-color: #C1123F;
-}
-/* Product Card Hover */
-.product-card:hover {
-    background-color: #38202B;
 }
 
 .product-card img{
@@ -325,6 +333,7 @@ header {
     padding: 12px 24px;
     border-radius: 5px;
     font-size: 14px;
+    transition: background-color 0.3s ease;
 }
 
 .offer-content a:hover {
@@ -363,6 +372,11 @@ header {
     box-sizing: border-box;
     background-color: #25151D;
     border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.feature_card:hover {
+    background-color: #38202B;
 }
 
 .feature_card h3 {
@@ -375,10 +389,6 @@ header {
     color: #B99AA5;
     font-size: 14px;
     line-height: 1.6;
-}
-
-.feature_card:hover {
-    background-color: #38202B;
 }
 
 /* Footer Section */
